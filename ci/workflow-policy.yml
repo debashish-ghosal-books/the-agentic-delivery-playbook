@@ -1,0 +1,25 @@
+# From The Agentic Delivery Playbook, Appendix F.4.
+# .github/workflows/workflow-policy.yml
+name: workflow-policy
+on:
+  pull_request:
+    paths: [".github/workflows/**", "policy/**"]
+permissions:
+  contents: read
+jobs:
+  policy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Workflow permissions policy
+        run: |
+          docker run --rm -v "$PWD:/project" \
+            openpolicyagent/conftest:v0.71.1 \
+            test --policy policy .github/workflows
+      - name: Flag pull_request_target
+        run: |
+          if grep -rlw --exclude=workflow-policy.yml \
+              'pull_request_target' .github/workflows/; then
+            echo "::error::pull_request_target runs with repository secrets on fork PRs. It needs a security review first."
+            exit 1
+          fi

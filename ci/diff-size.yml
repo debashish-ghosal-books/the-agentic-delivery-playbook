@@ -1,0 +1,43 @@
+# From The Agentic Delivery Playbook, Appendix F.1.
+# .github/workflows/diff-size.yml
+name: diff-size
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+permissions:
+  contents: read
+  pull-requests: read
+jobs:
+  diff-size:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 2
+      - name: Check changed lines
+        env:
+          LABELS: ${{ join(github.event.pull_request.labels.*.name, ',') }}
+          TECH_LEADS: ${{ vars.TECH_LEADS }}
+          PR: ${{ github.event.pull_request.number }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -o pipefail
+          exempt=no
+          if [[ ",$LABELS," == *",size-exempt,"* ]]; then
+            by=$(gh api "repos/$GITHUB_REPOSITORY/issues/$PR/events" \
+              --paginate --jq '.[] | select(.event == "labeled")
+                | select(.label.name == "size-exempt") | .actor.login' \
+              | tail -n 1)
+            echo "size-exempt added by: $by"
+            [ -n "$by" ] && [[ ",$TECH_LEADS," == *",$by,"* ]] && exempt=yes
+          fi
+          changed=$(git diff --numstat HEAD^1 HEAD -- . \
+            ':(exclude)*.lock' ':(exclude)*package-lock.json' ':(exclude)*__snapshots__*' \
+            | awk '$1 != "-" { s += $1 + $2 } END { print s+0 }')
+          echo "Changed lines: $changed"
+          if [ "$changed" -gt 500 ] && [ "$exempt" = no ]; then
+            echo "::error::$changed changed lines is over the 500-line hard limit. Split it into stacked PRs, or ask a tech lead to add the size-exempt label."
+            exit 1
+          elif [ "$changed" -gt 300 ]; then
+            echo "::warning::$changed changed lines is over the 300-line soft diff ceiling."
+          fi

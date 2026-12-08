@@ -1,0 +1,7 @@
+# From The Agentic Delivery Playbook, Appendix F.5.
+# .github/CODEOWNERS
+/.github/            @your-org/platform-leads
+/policy/             @your-org/platform-leads
+/infra/              @your-org/platform-leads
+/src/auth/           @your-org/security-leads
+/src/billing/        @your-org/payments-leads
