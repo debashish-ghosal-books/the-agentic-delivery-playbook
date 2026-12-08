@@ -8,7 +8,7 @@ Starting points for the files agents read, from *The Agentic Delivery Playbook*,
 | [`shared-config-layout.md`](shared-config-layout.md) | B.10 A Layout for the Shared Configuration Repository (Chapter 10) |
 | [`agent-inventory.md`](agent-inventory.md) | B.10 Update the Agent Inventory (Chapter 10) |
 
-The starter file is named `AGENTS.template.md` so that agent tools working in this repository don't read it as this repository's rules. Rename it to `AGENTS.md` when you copy it into your own repository.
+With the name `AGENTS.template.md`, agent tools working in this repository don't read the starter file as this repository's rules. Rename it to `AGENTS.md` when you copy it into your own repository.
 
 ## A Starter AGENTS File
 
