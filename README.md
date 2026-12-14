@@ -1,4 +1,4 @@
-[← Back to the author page](https://github.com/debashish-ghosal-books)
+[Author page](https://github.com/debashish-ghosal-books)
 
 # The Agentic Delivery Playbook
 
