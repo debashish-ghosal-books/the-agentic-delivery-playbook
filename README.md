@@ -43,6 +43,8 @@ Debashish Ghosal is an engineering executive and technical author with more than
 - [The AI-Native Engineering Manager's Field Manual](https://www.amazon.com/dp/B0HTYDWN6H): *Leading the Shift from Traditional Software Teams to Reliable AI-Native Delivery*
 - [The New Engineering Ladder](https://www.amazon.com/dp/B0HTVQW8DC): *What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
 - [Leading Through the Cuts](https://www.amazon.com/dp/B0HV3CL76F): *A Technology Leader's Guide to Layoffs, Reorgs, and Shifting Priorities*
+- [The AI Value Stream Handbook](https://www.amazon.com/dp/B0HVYR4M87): *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
+- [AI Agent Patterns for Software Delivery](https://www.amazon.com/dp/B0HTKD3K5B): *10 Patterns and 20 Workflows That Remove the Waits Across Product, Engineering, Security, and SRE*
 
 All the books and their companion repositories: [github.com/debashish-ghosal-books](https://github.com/debashish-ghosal-books)
 
