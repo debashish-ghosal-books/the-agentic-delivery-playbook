@@ -1,3 +1,5 @@
+[← Back to the author page](https://github.com/debashish-ghosal-books)
+
 # The Agentic Delivery Playbook
 
 *An Operating Manual for Leaders of Engineering Organizations*
@@ -32,21 +34,11 @@ The Agentic Delivery Playbook is an operating manual for directors and senior ma
 
 <img src="https://raw.githubusercontent.com/debashish-ghosal-books/.github/main/profile/author.jpg" alt="Debashish Ghosal" width="160" align="right">
 
-Debashish Ghosal is an engineering executive and technical author with more than two decades of building cloud infrastructure and high-traffic consumer systems at Microsoft and Warner Bros. He has led engineering organizations responsible for mission-critical cloud platforms, global consumer applications, and the internal tooling that keeps hundreds of developers productive. Inside his organization, he leads AI-native transformation as a player-coach, building AI context registries, DORA and AI ROI telemetry, and developer platforms that serve roughly a thousand engineers. He also publishes open-source tools for the trust, verification, and governance of AI agents, including deterministic policy engines and dual-LLM plan verification. He is the author of four books for engineering leaders. He believes great engineering leadership is equal parts technical depth and empathy for the people who build the software.
+Debashish Ghosal is an engineering executive and technical author with more than two decades of building cloud infrastructure and high-traffic consumer systems at Microsoft and Warner Bros. He has led engineering organizations responsible for mission-critical cloud platforms, global consumer applications, and the internal tooling that keeps hundreds of developers productive. Inside his organization, he leads AI-native transformation as a player-coach, building AI context registries, DORA and AI ROI telemetry, and developer platforms that serve roughly a thousand engineers. He also publishes open-source tools for the trust, verification, and governance of AI agents, including deterministic policy engines and dual-LLM plan verification. He believes great engineering leadership is equal parts technical depth and empathy for the people who build the software.
 
 [Amazon author page](https://www.amazon.com/author/debashish.ghosal) · [LinkedIn](https://www.linkedin.com/in/deghosal)
 
 <br clear="right">
-
-## Other Books by the Author
-
-- [The AI-Native Engineering Manager's Field Manual](https://www.amazon.com/dp/B0HTYDWN6H): *Leading the Shift from Traditional Software Teams to Reliable AI-Native Delivery*
-- [The New Engineering Ladder](https://www.amazon.com/dp/B0HTVQW8DC): *What Every Software Engineer Owns When AI Writes the Code, from Junior to Principal*
-- [Leading Through the Cuts](https://www.amazon.com/dp/B0HV3CL76F): *A Technology Leader's Guide to Layoffs, Reorgs, and Shifting Priorities*
-- [The AI Value Stream Handbook](https://www.amazon.com/dp/B0HVYR4M87): *A Guide for IT Leaders and Process Owners to Map Workflows, Find Where Work Waits, and Apply AI*
-- [AI Agent Patterns for Software Delivery](https://www.amazon.com/dp/B0HTKD3K5B): *10 Patterns and 20 Workflows That Remove the Waits Across Product, Engineering, Security, and SRE*
-
-All the books and their companion repositories: [github.com/debashish-ghosal-books](https://github.com/debashish-ghosal-books)
 
 ## License and Copyright
 
