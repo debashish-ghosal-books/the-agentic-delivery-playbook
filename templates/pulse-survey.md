@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix B.8, Chapter 8.
 
-DORA's research on a clear AI stance checks four perceptions among engineers. Ask them as four questions each month, and report the answers by team next to weekly active use:
+DORA's research on a clear AI stance checks four perceptions among engineers. Ask them as four questions each month. Report the answers by team, next to weekly active use:
 
 1. Do you know whether you're expected to use agents in your work?
 2. Do you know how the organization supports experimenting with them?

@@ -22,7 +22,7 @@ Days 61 to 90:
 - [ ] Engineering managers have checked use and churn by team, and you've moved champions to the teams that lag.
 - [ ] You and HR have updated the review guidance to cite outcomes and omit usage counts.
 
-You're done when each team uses agents above the agreed floor without a mandate. Churn on agent-assisted work is also no worse than on human work of the same task type. Each week, look at open tool requests older than the promised answer time. Each month, look at use and churn by team, and at the pulse survey.
+You're done when each team uses agents above the agreed floor without a mandate. Churn on agent-assisted work also has to be no worse than on human work of the same task type. Look weekly at open tool requests older than the promised answer time. Use and churn by team get a monthly look, as does the pulse survey.
 
 ## Brief for Your VP or CTO
 

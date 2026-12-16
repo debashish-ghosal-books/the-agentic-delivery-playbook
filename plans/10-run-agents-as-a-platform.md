@@ -19,7 +19,7 @@ Days 61 to 90:
 - [ ] The first upgrade has gone through the eval gate and one squad.
 - [ ] You've held the first quarterly inventory review, and agents without an owner have retired.
 
-You're done when the upgraded squad's diff size and review time match its baseline, and the review has assigned or retired each agent without an owner. Each week, review answer time for tool requests. Each month, review spend against the cap and docs past their review date.
+You're done when the upgraded squad's diff size and review time match its baseline, and the review has assigned or retired each agent without an owner. Review answer time for tool requests weekly. Monthly, review spend against the cap. Also check the docs past their review date.
 
 ## Brief for Your VP or CTO
 

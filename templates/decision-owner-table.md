@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix A, Chapter 5.
 
-The TPM drafts the table, and you sign it with your product and program peers. Adapt the assignments to your organization, but keep one accountable role per row, because when two roles share a decision, each waits for the other.
+The TPM drafts the table, and you sign it with your product and program peers. Adapt the assignments to your organization, but keep one accountable role per row. When two roles share a decision, each one typically waits for the other, and the decision sits unmade until a date slips and someone finally asks which of the two roles was supposed to own it.
 
 | Decision | Accountable | Delegate | Consulted first |
 |---|---|---|---|
@@ -27,4 +27,4 @@ The TPM drafts the table, and you sign it with your product and program peers. A
 | Build or buy for each agent capability (Ch. 10) | Director | Platform runs the evaluation | Security, finance partner |
 | The wave order and the limits on change (Ch. 11) | Director | TPM tracks the waves | Engineering managers |
 
-Each quarter, list the decisions that caused a slip and ask who believed they were accountable for each. Any decision with two owners or none gets a row.
+Every quarter, list the decisions that caused a slip and ask who believed they were accountable for each. Any decision with two owners (or none) gets a row.

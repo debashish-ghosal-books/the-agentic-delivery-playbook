@@ -23,7 +23,7 @@ Days 61 to 90:
 - [ ] A staff engineer has run the first monthly drift count against the baseline.
 - [ ] You've reviewed last quarter's missed dates with the TPM and found every decision nobody owned.
 
-You're done when rework after first review is down against the baseline, and every cross-team decision has one owner. Each week, look at the open items from the Launch-Risk Review. Each month, look at rework after first review, the drift count, and the hours your managers spend in status meetings.
+You've finished when rework after first review is measurably down against the baseline, and every cross-team decision has exactly one owner. Look at the open items from the Launch-Risk Review weekly. Once a month, check rework after first review and the drift count, along with the hours your managers spend in status meetings.
 
 ## Brief for Your VP or CTO
 

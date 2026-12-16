@@ -23,7 +23,7 @@ Days 61 to 90:
 - [ ] You've checked whether each constraint moved, and picked each team's next one.
 - [ ] Each placement at its kill date has scaled or stopped, on your decision.
 
-You're done when at least one constraint has moved against the baseline, and every team has its next constraint. Each week, look at queue time at each team's constraint. Each month, look at lead time and 14-day churn by team, along with readiness scores.
+You're done when at least one constraint has measurably moved against the baseline, and every team has its next constraint. Check queue time at each team's constraint weekly. Then, once a month, look at lead time and 14-day churn by team, along with readiness scores.
 
 ## Brief for Your VP or CTO
 

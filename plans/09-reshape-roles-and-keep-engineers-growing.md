@@ -20,7 +20,7 @@ Days 61 to 90:
 - [ ] You've published the updated promotion rubric before the next cycle.
 - [ ] You've held the first team-shape review against the constraint data.
 
-You're done when no senior is over the review budget, and you've published the rubric. Each week, look at review hours per senior. Each month, look at the share of incidents where the owner needed help explaining the code, and the junior openings in the hiring plan.
+Finished means no senior is over the review budget, and you've published the rubric. Check review hours per senior weekly. Every month, look at the share of incidents where the owner needed help explaining the code, and at the junior openings in the hiring plan.
 
 ## Brief for Your VP or CTO
 

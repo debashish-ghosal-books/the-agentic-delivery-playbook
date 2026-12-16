@@ -22,7 +22,7 @@ Days 61 to 90:
 - [ ] You've sent the first ROI one-pager, with the friction first and every team in it.
 - [ ] You've agreed next quarter's targets with your VP and your finance partner.
 
-You're done when your VP and finance have the brief, and no one in your organization reports a per-person metric. Each week, look at review turnaround and Change Failure Rate for the teams that use agents most. Each month, look at the full scorecard, the label split, and cost per completed task. Send the brief each quarter.
+This plan is finished when your VP and finance have the brief, and no one in your organization reports a per-person metric. Watch review turnaround and Change Failure Rate weekly for the teams that use agents most. Monthly, go through the full scorecard and the label split, plus cost per completed task. Send the brief quarterly.
 
 ## Brief for Your VP or CTO
 

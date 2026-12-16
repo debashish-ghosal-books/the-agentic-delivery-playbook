@@ -20,7 +20,7 @@ Days 61 to 90:
 - [ ] The graduation gate has run on the leading pilots, and each graduate has a launch plan with a date for retiring the old way.
 - [ ] You've published the kills next to the graduations.
 
-You're done when every pilot has a charter, and you've published at least one graduation or one kill. Each week, look at pilots past their charter date without a decision. Each month, review the portfolio against the cap, and the four-week and twelve-week use for each graduate.
+The 90 days are over when every pilot has a charter, and you've published at least one graduation or one kill. Each week, find the pilots past their charter date without a decision. Review the portfolio against the cap monthly, along with the four-week and twelve-week use for each graduate.
 
 ## Brief for Your VP or CTO
 

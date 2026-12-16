@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix A, Chapter 7.
 
-If the team can't fill it in, the pilot isn't ready to start.
+Can't fill it in? Then the pilot isn't ready to start.
 
 | Field | Your answer |
 |---|---|

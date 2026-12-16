@@ -13,7 +13,7 @@ From *The Agentic Delivery Playbook*, Appendix B.10, Chapter 10.
 | Monthly cost | ___ |
 | Last used | ___ |
 
-To find agents nobody registered, search CI configurations for agent tool commands, and audit the tokens and bot accounts with write access to repositories or production.
+To find agents nobody registered, search CI configurations for agent tool commands, and audit the tokens and bot accounts with write access to repositories or production, then register each one you find or turn it off.
 
 Each quarter:
 

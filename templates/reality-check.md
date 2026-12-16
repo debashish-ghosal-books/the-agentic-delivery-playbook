@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix A, Chapter 6.
 
-The tech lead and product manager run it within a week of the demo, before anyone commits an external date. An area fails when the answer is no or a warning sign shows.
+The tech lead and product manager run it within a week of the demo, before anyone commits an external date. An area fails when the answer is no. It also fails if a warning sign shows.
 
 1. Data and scale. Has the team tested against messy, high-volume production data, with a plan for migrating existing records? Warning signs:
    - The team hasn't run a load test or planned the migration.
@@ -20,4 +20,4 @@ The tech lead and product manager run it within a week of the demo, before anyon
 5. Release and rollback. Can a feature flag turn it off in under sixty seconds without corrupting data? Warning sign:
    - A one-step schema migration that breaks backward compatibility, without an off switch.
 
-If three or more areas fail, treat the project, as a rule of thumb, as about 20 percent done, and budget real time for hardening in the date.
+If three or more areas fail, treat the project (as a rough rule of thumb) as about 20 percent done, and budget real time for hardening in the date, since most of what's left is the integration and production work the demo skipped.

@@ -12,9 +12,9 @@ With the name `AGENTS.template.md`, agent tools working in this repository don't
 
 ## A Starter AGENTS File
 
-Keep the root AGENTS.md under 200 lines, because agents miss the rules that matter in a long file. Add one inside a sensitive subdirectory, such as `payments/` or `auth/`, with only the rules that differ from the root. Agents that follow the agents.md convention, including GitHub Copilot, give the nearest AGENTS.md precedence for the file the agent is editing. By default, Claude Code reads AGENTS.md only when no CLAUDE.md sits in the working directory or above it. If your repository has a CLAUDE.md, add the line `@AGENTS.md` to it.
+Keep the root AGENTS.md under 200 lines, because agents routinely miss the rules that matter in a long file. Add one inside a sensitive subdirectory, such as `payments/` or `auth/`, with only the rules that differ from the root. Agents that follow the agents.md convention, including GitHub Copilot, give the nearest AGENTS.md precedence for the file the agent is editing. By default, Claude Code reads AGENTS.md only when no CLAUDE.md sits in the working directory or above it. If your repository has a CLAUDE.md, add the line `@AGENTS.md` to it.
 
-Sections 2 to 4 follow Chapters 4 and 5, and the header comes from B.10. Move recurring lessons from the Friday session into linters or CI checks wherever you can.
+Sections 2 to 4 follow Chapters 4 and 5, and the header comes from B.10. Also move recurring lessons from the Friday session into linters or CI checks wherever you can.
 
 ## Adoption Checklist
 

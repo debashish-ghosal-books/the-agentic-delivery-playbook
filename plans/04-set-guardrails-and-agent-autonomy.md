@@ -25,7 +25,7 @@ Days 61 to 90:
 - [ ] The platform lead has moved slow checks out of the fast tier.
 - [ ] You've held the first exceptions review with the security lead.
 
-You're done when no workflow combines all three legs, every connector is on the list, and the fast checks finish in under three minutes. Each week, review the oldest open tool request and the fast-check duration. Each month, look at the log sample, the Level 3 sample, and the open exceptions.
+The plan is complete when no workflow combines all three legs and every connector is on the list, with the fast checks finishing in under three minutes. Review the oldest open tool request and the fast-check duration every week. Each month, go through the log sample and the Level 3 sample, then the open exceptions.
 
 ## Brief for Your VP or CTO
 

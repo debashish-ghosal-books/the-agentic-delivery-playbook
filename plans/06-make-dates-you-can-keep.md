@@ -19,7 +19,7 @@ Days 61 to 90:
 - [ ] You've agreed the date policy with product leadership and published it.
 - [ ] Product managers report slips at least four weeks out, through the Launch-Risk Review.
 
-You're done when no external date leaves engineering without a P90, and no prototype lacks an expiry date. Each week, look at Type B and C slices past their P90. Each month, compare external dates met against committed dates, and review prototypes nearing expiry.
+Done means no external date leaves engineering without a P90, and no prototype lacks an expiry date. Weekly, look at Type B and C slices past their P90. Compare external dates met against committed dates monthly, and review prototypes nearing expiry.
 
 ## Brief for Your VP or CTO
 

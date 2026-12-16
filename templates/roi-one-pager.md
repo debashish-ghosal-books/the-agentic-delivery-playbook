@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix A and Appendix B.2, Chapter 2.
 
-The Delegate Kit (B.2) has the fill-in steps. Every speed or adoption number appears next to lead time, Change Failure Rate, or churn.
+The Delegate Kit (B.2) has the fill-in steps. Every speed or adoption number appears directly next to lead time or Change Failure Rate (or churn).
 
 ## Fill-In Steps
 

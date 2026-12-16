@@ -22,7 +22,7 @@ Days 61 to 90:
 - [ ] The platform lead has tuned the merge queue, with batching, affected-test selection, and an urgent lane.
 - [ ] Each squad's daily cap on background-agent tickets is at or below what reviewers cleared on an average day last month.
 
-You're done when the merge queue runs on every main branch and P90 review turnaround is under eight business hours. Every agent pull request also has an author of record, and no senior is over the review budget. Each week, look at P50 and P90 review turnaround, and at open agent pull requests without an author. Each month, look at senior review hours against the budget, CI runs per merged pull request, and escaped defects.
+Call this area done when the merge queue runs on every main branch and P90 review turnaround is under eight business hours. Every agent pull request also has an author of record. And no senior is over the review budget. Weekly, look at P50 and P90 review turnaround, and at open agent pull requests without an author. Senior review hours against the budget, CI runs per merged pull request, and escaped defects get a look every month.
 
 ## Brief for Your VP or CTO
 

@@ -2,7 +2,7 @@
 
 From *The Agentic Delivery Playbook*, Appendix B.5, Chapter 5.
 
-Use Michael Nygard's sections for the context and the decision and its consequences, and add the pattern lock, which points agents to the code to copy. The tech lead or staff engineer signs it. Here is the one from BI's case in Chapter 5:
+Use Michael Nygard's sections for the context and the decision and its consequences, and add the pattern lock, which points agents to the code to copy. The tech lead or staff engineer signs it. BI's ADR from the Chapter 5 case reads:
 
 ```markdown
 # ADR 014: One retry wrapper for outbound calls
