@@ -16,6 +16,7 @@ Days 31 to 60:
 - [ ] Every repository's AGENTS.md states its data class.
 - [ ] The approved list is open, with its fast path and a published answer time.
 - [ ] You've written down the autonomy levels and the classes allowed at Level 3.
+- [ ] The guardrail stack runs on every repository, from the local checks to canary rollback, with the CI flag on weakened tests.
 - [ ] Each critical gate has failed once on purpose.
 - [ ] The outbound allowlist is on, and agent sessions log tool calls and outbound requests.
 

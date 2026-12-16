@@ -21,7 +21,7 @@ Days 61 to 90:
 
 - [ ] Engineering managers have rerun the audit and the maps.
 - [ ] You've checked whether each constraint moved, and picked each team's next one.
-- [ ] Each placement at its kill date has scaled or stopped, on your decision.
+- [ ] Each placement at its kill date has continued as a pilot or stopped, on your decision, and none has scaled before the Chapter 7 graduation gate.
 
 You're done when at least one constraint has measurably moved against the baseline, and every team has its next constraint. Check queue time at each team's constraint weekly. Then, once a month, look at lead time and 14-day churn by team, along with readiness scores.
 

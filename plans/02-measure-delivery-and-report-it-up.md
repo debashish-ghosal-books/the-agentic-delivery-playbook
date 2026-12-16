@@ -7,7 +7,7 @@ From *The Agentic Delivery Playbook*, Appendix A.
 Days 1 to 30:
 
 - [ ] A staff engineer has written the scorecard definitions, and each team has a first scorecard.
-- [ ] The authorship labels are in the pull request template.
+- [ ] The authorship and task-type labels are in the pull request template, and tech leads tag each ticket as Type A, B, or C.
 - [ ] The platform lead and your finance partner report what agents and CI cost each month.
 - [ ] Each team has an outcome measure, agreed with your product peer.
 

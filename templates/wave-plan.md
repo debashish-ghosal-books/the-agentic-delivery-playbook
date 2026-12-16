@@ -7,7 +7,7 @@ Run at most three full area plans at once. Give each team at most three changes 
 Wave 1 (Days 1 to 90) runs Chapters 1 to 3, plus the first 30 days of Chapters 4 and 8.
 
 - [ ] Every team has run the bottleneck audit in the first two weeks, and you've adjusted the wave plan to what it found.
-- [ ] Each team started with three changes: the first 30 days of guardrails from the platform lead, and the authorship labels and review limits from its engineering manager.
+- [ ] Each team started with three changes: the first 30 days of guardrails from the platform lead, and the review limits and the labels for authorship and task type from its engineering manager.
 - [ ] Each later change started when an earlier one ran without reminders. The constraint fix and champions with learning time came first, then the two-tier review and the merge queue.
 
 You're done with this wave when you know the constraint and your VP has seen the scorecard. Review also runs within its limits, and the platform lead has closed the leak paths, which means secret scanning on every repository and an owner for every agent.
