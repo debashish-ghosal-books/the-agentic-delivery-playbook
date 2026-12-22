@@ -29,7 +29,8 @@ jobs:
                 | select(.label.name == "size-exempt") | .actor.login' \
               | tail -n 1)
             echo "size-exempt added by: $by"
-            [ -n "$by" ] && [[ ",$TECH_LEADS," == *",$by,"* ]] && exempt=yes
+            leads=",${TECH_LEADS// /},"
+            [ -n "$by" ] && [[ "$leads" == *",$by,"* ]] && exempt=yes
           fi
           changed=$(git diff --numstat HEAD^1 HEAD -- . \
             ':(exclude)*.lock' ':(exclude)*package-lock.json' ':(exclude)*__snapshots__*' \
@@ -38,6 +39,6 @@ jobs:
           if [ "$changed" -gt 500 ] && [ "$exempt" = no ]; then
             echo "::error::$changed changed lines is over the 500-line hard limit. Split it into stacked PRs, or ask a tech lead to add the size-exempt label."
             exit 1
-          elif [ "$changed" -gt 300 ]; then
+          elif [ "$changed" -gt 300 ] && [ "$exempt" = no ]; then
             echo "::warning::$changed changed lines is over the 300-line soft diff ceiling."
           fi

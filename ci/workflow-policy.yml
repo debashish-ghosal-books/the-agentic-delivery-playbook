@@ -18,8 +18,8 @@ jobs:
             test --policy policy .github/workflows
       - name: Flag pull_request_target
         run: |
-          if grep -rlw --exclude=workflow-policy.yml \
-              'pull_request_target' .github/workflows/; then
+          if grep -rlE --exclude=workflow-policy.yml \
+              '^[^#]*\bpull_request_target\b' .github/workflows/; then
             echo "::error::pull_request_target runs with repository secrets on fork PRs. It needs a security review first."
             exit 1
           fi

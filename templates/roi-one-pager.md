@@ -29,7 +29,7 @@ The engineering managers and the platform lead complete the Field Manual templat
 
 ## 3. Constraints, Fixes, and What Didn't Improve
 - Constraint: [such as review turnaround up 25% on the backend monorepo]
-- Fix in place: [such as the 300-line limit and the Tier 1 gate]
+- Fix in place: [such as the 300-line ceiling and the Tier 1 gate]
 - Didn't improve: [such as Type C work moving no faster]
 
 ## 4. Run-Rate Cost and Next Quarter

@@ -14,6 +14,12 @@ deny contains msg if {
 }
 
 deny contains msg if {
+	some name, job in input.jobs
+	job.permissions == "write-all"
+	msg := sprintf("Don't use 'permissions: write-all' in job '%s'.", [name])
+}
+
+deny contains msg if {
 	some scope, level in input.permissions
 	level == "write"
 	msg := sprintf("Grant '%s: write' to the job that needs it.", [scope])

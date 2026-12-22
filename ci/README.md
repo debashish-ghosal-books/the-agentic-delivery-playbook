@@ -17,7 +17,7 @@ Pin third-party actions to a full commit SHA rather than a tag, so a compromised
 
 ## F.1 Diff-Size Check (Chapter 3)
 
-The check warns above 300 changed lines and fails above 500, and lockfiles and test snapshots don't count toward the total. A tech lead can add the `size-exempt` label to skip it for a codemod or a generated change. But anyone with triage access can add a label, so the job also checks who actually added it. That person must be in `TECH_LEADS`, a repository variable that holds the tech leads' GitHub usernames separated by commas.
+The check warns above 300 changed lines and fails above 500, and lockfiles and test snapshots don't count toward the total. A tech lead can add the `size-exempt` label to skip it for a codemod or a generated change. But anyone with triage access can add a label, so the job also checks who actually added it. That person must be in `TECH_LEADS`, a repository variable that holds the tech leads' GitHub usernames separated by commas (the job ignores spaces).
 
 The workflow is [`diff-size.yml`](diff-size.yml).
 
@@ -62,7 +62,7 @@ Run the policy in CI, together with a check for the trigger from the LF case.
 
 The workflow is [`workflow-policy.yml`](workflow-policy.yml).
 
-If a workflow truly needs `pull_request_target`, read GitHub's security guidance for it first (see Appendix D), then add an `--exclude` for that one file. Don't make `workflow-policy` a required check, because its path filter skips most PRs, which leaves a required check pending.
+The check skips anything after a `#`, so a comment that mentions the trigger doesn't fail it. If a workflow truly needs `pull_request_target`, read GitHub's security guidance for it first (see Appendix D), then add an `--exclude` for that one file. Don't make `workflow-policy` a required check, because its path filter skips most PRs, which leaves a required check pending.
 
 ## F.5 Code Owners for "Human Elevation Required" Paths (Chapters 4 and 5, and Appendix B.4, Layer 1)
 

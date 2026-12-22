@@ -7,8 +7,9 @@ Scripts and steps from *The Agentic Delivery Playbook*, Appendix E, that compute
 | [`audit_sample.sh`](audit_sample.sh), [`audit_stages.py`](audit_stages.py) | E.1 Audit Stage Times (Chapter 1) |
 | [`churn14.py`](churn14.py) | E.2 14-Day Code Churn (Chapters 1 and 2) |
 | This README | E.3 Review Turnaround Time (Chapters 2 and 3) and E.4 The DORA Metrics (Chapter 2) |
+| [`forecast.py`](forecast.py) | E.5 Monte Carlo Date Forecast (Chapter 6) |
 
-These recipes measure the audit stages, 14-day churn, review turnaround, and the DORA metrics with GitHub's `gh` command-line tool, plain `git`, and short Python 3.8+ scripts. The `git` steps work anywhere, and GitLab, Azure DevOps, and Bitbucket expose the same pull request timestamps through their REST APIs. Appendix F.7 maps the GitHub settings to other platforms.
+These recipes measure the audit stages, 14-day churn, review turnaround, and the DORA metrics with GitHub's `gh` command-line tool, plain `git`, and short Python 3.8+ scripts. And E.5 turns weekly throughput into a forecast of when a project will finish. The `git` steps work anywhere, and GitLab, Azure DevOps, and Bitbucket expose the same pull request timestamps through their REST APIs. Appendix F.7 maps the GitHub settings to other platforms.
 
 Twenty or thirty pull requests is a small sample, so treat percentiles as roughly directional. And report every number at team or system level, never per person (Chapter 2).
 
@@ -53,7 +54,7 @@ What it does and doesn't count:
 
 ## E.3 Review Turnaround Time (Chapters 2 and 3)
 
-Review Turnaround Time runs from a PR being ready for review to human approval. That's Stage 3 plus Stage 4 from E.1, the script's `3+4 Review Turnaround` row, so you don't need a separate script for it. For a team dashboard, run E.1 weekly on all that week's PRs, and track that row's P50 and P90 closely. Chapter 2 calls under 4 to 8 business hours healthy. The script counts calendar hours, so expect noticeably higher numbers across weekends.
+Review Turnaround Time runs from a PR being ready for review to human approval. That's Stage 3 plus Stage 4 from E.1, the script's `3+4 Review Turnaround` row, so you don't need a separate script for it. For a team dashboard, run E.1 weekly on all that week's PRs, and track that row's P50 and P90 closely. Chapter 2 calls a P90 under eight business hours healthy. The script counts calendar hours, so expect noticeably higher numbers across weekends.
 
 ## E.4 The DORA Metrics (Chapter 2)
 
@@ -83,3 +84,16 @@ gh api --paginate "repos/OWNER/REPO/deployments?environment=production&per_page=
 Each deployment's success or failure is under `repos/OWNER/REPO/deployments/ID/statuses`.
 
 Pair every speed number with its stability number in every report (Chapter 2). And keep Chapter 1's end-to-end feature lead time, from approved spec to production, beside DORA's commit-based Lead Time for Changes.
+
+## E.5 Monte Carlo Date Forecast (Chapter 6)
+
+Chapter 6 forecasts a whole project by drawing random past weeks of throughput until they add up to the remaining slices. From your tracker, export the number of slices the team finished in each of the last 26 weeks, one number per line, and keep the weeks with none as 0. Then give the script that file and the count of slices left.
+
+The script is [`forecast.py`](forecast.py).
+
+Notes on the script:
+
+- The weeks with zero finished slices stay in the history (don't drop them as outliers). Holidays, incidents, and blocked weeks are part of the spread that sets P90.
+- Use a history with the same mix of task types as the project. If the project has more Type B or C work than usual, use weeks from similar projects (Chapter 6).
+- Rerun it when a Type B or C slice runs past its own P90, or when the scope changes (Appendix B.6). The product manager moves the external date only when the P90 date moves.
+- Weeks in the output are calendar weeks counted from the start date, so add a holiday shutdown inside the window by hand.
